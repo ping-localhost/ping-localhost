@@ -7,8 +7,8 @@ I'm a boring developer, who happens to do something, sometimes.
 ---
 #### 👷 Check out what I'm currently working on
 
-- [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) - Control your BigTreeTech Panda Status via Home Assistant (1 day ago)
-- [ping-localhost/fixi](https://github.com/ping-localhost/fixi) - Home Assistant Fixi Integration (1 day ago)
+- [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) - Control your BigTreeTech Panda Status via Home Assistant (2 days ago)
+- [ping-localhost/fixi](https://github.com/ping-localhost/fixi) - Home Assistant Fixi Integration (2 days ago)
 - [ping-localhost/zabbix-agent](https://github.com/ping-localhost/zabbix-agent) - Automates the installation and configuration of the Zabbix agent (1 month ago)
 - [florianv/symfony-swap](https://github.com/florianv/symfony-swap) - Drop-in Symfony bundle for currency conversion: configurable services, multi-provider exchange rates with fallback and caching. (9 months ago)
 - [Pyrrah/GravatarBundle](https://github.com/Pyrrah/GravatarBundle) - Pyrrah Gravatar Bundle for Symfony 6.4 to 8.x (9 months ago)
@@ -27,8 +27,8 @@ I'm a boring developer, who happens to do something, sometimes.
 
 #### 🔭 Latest releases I've contributed to
 
-- [ping-localhost/fixi](https://github.com/ping-localhost/fixi) ([v1.2.5](https://github.com/ping-localhost/fixi/releases/tag/v1.2.5), 1 day ago) - Home Assistant Fixi Integration
-- [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) ([2.1.6](https://github.com/ping-localhost/panda-status/releases/tag/2.1.6), 1 day ago) - Control your BigTreeTech Panda Status via Home Assistant
+- [ping-localhost/fixi](https://github.com/ping-localhost/fixi) ([v1.2.5](https://github.com/ping-localhost/fixi/releases/tag/v1.2.5), 2 days ago) - Home Assistant Fixi Integration
+- [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) ([2.1.6](https://github.com/ping-localhost/panda-status/releases/tag/2.1.6), 2 days ago) - Control your BigTreeTech Panda Status via Home Assistant
 - [Pyrrah/GravatarBundle](https://github.com/Pyrrah/GravatarBundle) ([v1.6.0](https://github.com/Pyrrah/GravatarBundle/releases/tag/v1.6.0), 4 months ago) - Pyrrah Gravatar Bundle for Symfony 6.4 to 8.x
 - [florianv/symfony-swap](https://github.com/florianv/symfony-swap) ([6.0.0](https://github.com/florianv/symfony-swap/releases/tag/6.0.0), 8 months ago) - Drop-in Symfony bundle for currency conversion: configurable services, multi-provider exchange rates with fallback and caching.
 
@@ -36,11 +36,11 @@ I'm a boring developer, who happens to do something, sometimes.
 
 #### 🔨 My recent Pull Requests
 
-- [Stabilize WebSocket polling and optimistic light state](https://github.com/ping-localhost/panda-status/pull/87) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (1 day ago)
-- [Roll back broken idle-light power commands](https://github.com/ping-localhost/panda-status/pull/86) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (1 day ago)
-- [Use firmware power state for RGB idle light](https://github.com/ping-localhost/panda-status/pull/85) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (1 day ago)
-- [Fix bouncing RGB idle light state](https://github.com/ping-localhost/panda-status/pull/84) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (1 day ago)
-- [Fix idle light state refresh bouncing](https://github.com/ping-localhost/panda-status/pull/83) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (1 day ago)
+- [Stabilize WebSocket polling and optimistic light state](https://github.com/ping-localhost/panda-status/pull/87) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (2 days ago)
+- [Roll back broken idle-light power commands](https://github.com/ping-localhost/panda-status/pull/86) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (2 days ago)
+- [Use firmware power state for RGB idle light](https://github.com/ping-localhost/panda-status/pull/85) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (2 days ago)
+- [Fix bouncing RGB idle light state](https://github.com/ping-localhost/panda-status/pull/84) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (2 days ago)
+- [Fix idle light state refresh bouncing](https://github.com/ping-localhost/panda-status/pull/83) on [ping-localhost/panda-status](https://github.com/ping-localhost/panda-status) (2 days ago)
 
 
 
